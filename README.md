@@ -1,5 +1,7 @@
 # Yosr JSON Reliability Kit
 
+[![PyPI](https://img.shields.io/pypi/v/yosr-json-kit)](https://pypi.org/project/yosr-json-kit/) [![Python](https://img.shields.io/pypi/pyversions/yosr-json-kit)](https://pypi.org/project/yosr-json-kit/) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 **Valid JSON is not correct JSON.** A model can return output that parses as JSON
 almost every time and still extract the wrong values. This kit scores raw model
 outputs for JSON Schema extraction and reports both, side by side.

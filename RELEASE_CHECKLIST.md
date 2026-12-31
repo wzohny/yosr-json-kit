@@ -18,7 +18,7 @@ Prepared on 2026-12-31. Nothing below has been published or made public yet.
 ## Publish (you)
 
 ```bash
-cd /Users/waelzohny/work/yosrai_space/yosr-json-kit
+cd yosr-json-kit
 twine upload dist/*
 ```
 
