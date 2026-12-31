@@ -1,0 +1,9 @@
+Yosr JSON Reliability Kit
+Copyright 2026 Wael Zohny
+
+The scoring logic was extracted from the Yosr JSON Extractor 0.8B evaluation
+script by Yosr AI.
+
+The example rows in examples/ are taken from the held-out split of
+YosrAI/yosr-json-extract-sft (Apache-2.0), which includes rows from
+LiquidAI/structured-extraction (Apache-2.0) and synthetic rows created by Yosr AI.
